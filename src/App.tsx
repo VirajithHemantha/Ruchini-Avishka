@@ -448,7 +448,7 @@ export default function HomecomingInvitation() {
                     className={hasGuestInfo ? "mb-8" : "mb-12"}
                   >
                     <h2 className="font-playball text-4xl md:text-6xl text-white mb-2 drop-shadow-2xl">Homecoming Ceremony</h2>
-                    <p className="font-cinzel text-2xl md:text-4xl text-[#D4AF37] tracking-[0.2em] md:tracking-[0.3em] uppercase drop-shadow-lg mt-4">{INVITATION.couple.bride} & {INVITATION.couple.groom}</p>
+                    <p className="font-cinzel text-2xl md:text-4xl text-[#D4AF37] tracking-[0.2em] md:tracking-[0.3em] uppercase drop-shadow-lg mt-4">{INVITATION.couple.groom} & {INVITATION.couple.bride}</p>
                   </motion.div>
 
                   <button
@@ -572,13 +572,13 @@ export default function HomecomingInvitation() {
                   className="flex flex-col items-center"
                 >
                   <h1 className="font-playball text-[5.5rem] md:text-9xl text-[#FFFFFF] leading-none drop-shadow-sm">
-                    {INVITATION.couple.bride}
+                    {INVITATION.couple.groom}
                   </h1>
                   <span className="font-playball text-4xl md:text-6xl text-[#FFFFFF] my-2 drop-shadow-sm">
                     &
                   </span>
                   <h1 className="font-playball text-[5.5rem] md:text-9xl text-[#FFFFFF] leading-none drop-shadow-sm">
-                    {INVITATION.couple.groom}
+                    {INVITATION.couple.bride}
                   </h1>
                 </motion.div>
                 
@@ -663,7 +663,7 @@ export default function HomecomingInvitation() {
                   </div>
 
                   <p className="font-cinzel text-[12px] md:text-[13px] tracking-[0.25em] uppercase font-bold text-[#FFFFFF] mb-2">
-                    The Daughter Of
+                    The Son Of
                   </p>
                   
                   {/* Ornament with dot */}
@@ -683,7 +683,7 @@ export default function HomecomingInvitation() {
                     <div className="absolute inset-1 border border-[#D4AF37]/20 pointer-events-none" style={{ clipPath: 'polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px)' }}></div>
                     
                     <div className="py-6 px-4 flex flex-col items-center justify-center text-[#FFFFFF] font-cinzel text-xs md:text-sm tracking-[0.1em] relative z-10 font-bold leading-relaxed">
-                      <span className="uppercase">{INVITATION.parents.bride}</span>
+                      <span className="uppercase">{INVITATION.parents.groom}</span>
                     </div>
                   </div>
 
@@ -702,7 +702,7 @@ export default function HomecomingInvitation() {
                   </div>
 
                   <p className="font-cinzel text-[12px] md:text-[13px] tracking-[0.25em] uppercase font-bold text-[#FFFFFF] mb-2">
-                    The Son Of
+                    The Daughter Of
                   </p>
                   
                   {/* Ornament with dot */}
@@ -722,7 +722,7 @@ export default function HomecomingInvitation() {
                     <div className="absolute inset-1 border border-[#D4AF37]/20 pointer-events-none" style={{ clipPath: 'polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px)' }}></div>
                     
                     <div className="py-5 px-4 flex flex-col items-center justify-center text-[#FFFFFF] font-cinzel text-xs md:text-sm tracking-[0.1em] relative z-10 font-bold leading-relaxed">
-                      <span className="uppercase">{INVITATION.parents.groom}</span>
+                      <span className="uppercase">{INVITATION.parents.bride}</span>
                     </div>
                   </div>
 
@@ -1303,7 +1303,7 @@ export default function HomecomingInvitation() {
 
                 {/* Copyright Text */}
                 <p className="text-[#E0E0E0] text-[9px] md:text-xs tracking-[0.6em] font-cinzel uppercase font-bold mb-2">
-                  © 2026 {INVITATION.couple.bride} & {INVITATION.couple.groom}
+                  © 2026 {INVITATION.couple.groom} & {INVITATION.couple.bride}
                 </p>
 
                 {/* Promo Text */}
