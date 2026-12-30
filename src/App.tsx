@@ -15,6 +15,7 @@ const INVITATION = {
   },
   date: {
     displayNumeric: "16 . 01 . 2027",
+    displayTime: "7.00 PM Onwards",
     displayLong: "Saturday, 16th January 2027 · 7.00 PM Onwards",
     countdownTarget: "January 16, 2027 19:00:00",
   },
@@ -604,6 +605,7 @@ export default function HomecomingInvitation() {
                 >
                   <p className="text-[#FFFFFF] text-[10px] md:text-xs tracking-[0.3em] font-cinzel leading-[2.2] uppercase font-bold px-4">
                     {INVITATION.date.displayNumeric}<br/>
+                    {INVITATION.date.displayTime}<br/>
                     {INVITATION.venue.name}, {INVITATION.venue.city}
                   </p>
                 </motion.div>
@@ -814,6 +816,9 @@ export default function HomecomingInvitation() {
                       <span className="font-playball text-3xl md:text-5xl text-[#D4AF37] drop-shadow-sm">{INVITATION.date.displayNumeric}</span>
                       <div className="h-[0.5px] w-8 md:w-16 bg-[#D4AF37]/50" />
                     </div>
+                    <p className="mt-5 font-cinzel text-sm md:text-xl text-[#D4AF37] tracking-[0.25em] font-bold uppercase">
+                      {INVITATION.date.displayTime}
+                    </p>
                   </div>
                 </motion.div>
 
